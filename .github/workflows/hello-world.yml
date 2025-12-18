@@ -6,6 +6,6 @@ jobs:
     steps:
       -  name: my-step
          run: echo "hello world!"
-      -  name: my-world
-         run: echo "hello world 2"
+      -  name: name-job
+         run: echo "Gangeswara S - 24CB012"
   
